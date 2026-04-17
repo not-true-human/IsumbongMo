@@ -1,0 +1,14 @@
+<DOCTYPE!>
+    <html>
+<head>
+    <title>logout</title>
+</head>
+<body>
+
+
+<form method="POST" action="/logout/">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>
+</body>
+</html>

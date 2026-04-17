@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>Register</title>
+</head>
+<body>
+
+    <h1>page is working</h1>
+
+{% for message in messages %}
+<p>{{ message }}</p>
+{% endfor %}
+
+<form method="POST" action="/logout/">
+    {% csrf_token %}
+    <button type="submit">Logout</button>
+</form>
+
+</body>
+</html>
